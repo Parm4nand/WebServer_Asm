@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+as -o a.o main.s
+ld -o main a.o
+rm a.o
